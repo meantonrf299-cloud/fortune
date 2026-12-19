@@ -2,11 +2,11 @@
   "modpacks": [
     {
       "id": 1,
-      "name": "Nama Modpack",
-      "description": "Deskripsi modpack",
-      "version": "1.0",
-      "icon": "nama.png",
-      "file": "modpack1.zip"
+      "name": "fortune46-jr_v1.0",
+      "description": "Modpack performance with fortune jr,sodium ,lithium,other...",
+      "version": "1.21.11",
+      "icon": "fortunev.1.0.png",
+      "file": "fortune46-jr_v1.0-1.21.11.zip"
     }
   ]
 }
