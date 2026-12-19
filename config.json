@@ -3,10 +3,18 @@
     {
       "id": 1,
       "name": "fortune46-jr_v1.0",
-      "description": "Modpack performance with fortune jr,sodium ,lithium,other...",
+      "description": "Modpack performance with fortune jr,sodium ,lithium,other...(berupa mrpack yg dapat di import dengan launcher minecraft mu)",
       "version": "1.21.11",
       "icon": "icon.png",
       "file": "fortune46-jr_v1.0-1.21.11.mrpack"
+    },
+    {
+      "id": 2,
+      "name": "Sodium Pro",
+      "description": "Modpack performance with fortune sodium ,lithium,other...(berupa mrpack yg dapat di import dengan launcher minecraft mu)",
+      "version": "not release",
+      "icon": "console",
+      "file": "console"
     }
   ]
 }
