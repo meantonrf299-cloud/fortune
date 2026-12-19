@@ -1,0 +1,12 @@
+{
+  "modpacks": [
+    {
+      "id": 1,
+      "name": "Nama Modpack",
+      "description": "Deskripsi modpack",
+      "version": "1.0",
+      "icon": "nama.png",
+      "file": "modpack1.zip"
+    }
+  ]
+}
